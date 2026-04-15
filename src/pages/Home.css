@@ -1,0 +1,47 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* MAIN LAYOUT */
+.home {
+  display: flex;
+  height: 100vh;
+  background-color: #000;
+  color: white;
+}
+
+/* SIDEBAR */
+.home > :first-child {
+  width: 240px;
+  background-color: #000;
+}
+
+/* MAIN CONTENT */
+.home > :nth-child(2) {
+  flex: 1;
+  overflow-y: auto;
+  background: linear-gradient(to bottom, #1f1f1f, #121212);
+  padding: 20px;
+  padding-bottom: 100px; /* space for player */
+}
+
+/* SCROLLBAR */
+.home > :nth-child(2)::-webkit-scrollbar {
+  width: 8px;
+}
+
+.home > :nth-child(2)::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+.home > :nth-child(2) {
+  background: linear-gradient(
+    to bottom,
+    #1f1f1f,
+    #181818,
+    #121212
+  );
+}

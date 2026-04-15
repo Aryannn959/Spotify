@@ -1,0 +1,29 @@
+.sidebar {
+  background-color: black;
+  color: white;
+  width: 240px;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.sidebar-option:hover {
+  color: #1db954; /* Spotify green */
+}
+
+.sidebar-logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.active {
+  color: #1db954;
+  font-weight: bold;
+}

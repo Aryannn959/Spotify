@@ -1,0 +1,35 @@
+.main-content {
+  flex: 1;
+  background: #121212;
+  color: white;
+  padding: 20px;
+}
+.main-navbar {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.main-body {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #181818;
+  padding: 10px;
+  border-radius: 8px;
+  width: 150px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+.songs{
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+  gap: 20px;
+  margin-top: 20px;
+  padding: 10px;
+  overflow: hidden;
+}
